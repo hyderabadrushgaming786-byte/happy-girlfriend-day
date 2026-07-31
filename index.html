@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy National Girlfriend Day ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff5fa2,#ff9acb);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px 20px;
+}
+
+h1{
+font-size:38px;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:20px;
+border-radius:20px;
+margin:20px;
+backdrop-filter:blur(10px);
+}
+
+.gallery img{
+width:180px;
+border-radius:20px;
+margin:10px;
+box-shadow:0 0 20px rgba(255,255,255,.4);
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2e7a;
+font-size:18px;
+cursor:pointer;
+}
+
+footer{
+margin:40px;
+font-size:20px;
+}
+
+.heart{
+position:fixed;
+color:#fff;
+font-size:25px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Happy National Girlfriend Day ❤️</h1>
+
+<h2>To My Beautiful Girl</h2>
+
+<h1>SANJANA D.A. JAYSRI 💖</h1>
+
+<div class="card">
+
+<h2>21 July ❤️</h2>
+
+<p>
+The day you said <b>"YES"</b> became one of the happiest moments of my life.
+</p>
+
+<p>
+Thank you for coming into my life.
+You make every ordinary day feel special.
+Your smile is my peace,
+your happiness is my priority,
+and loving you is my favourite thing in this world.
+</p>
+
+<p>
+No matter what happens,
+I'll always respect you,
+care for you,
+support your dreams,
+and stay beside you.
+</p>
+
+<p>
+Happy National Girlfriend Day,
+My Love. ❤️
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Our Memories 📸</h2>
+
+<p>
+(Add Sanjana's photos here later from GitHub.)
+</p>
+
+</div>
+
+<button onclick="love()">
+Tap Here ❤️
+</button>
+
+<h2 id="msg"></h2>
+
+<footer>
+
+Forever Yours ❤️<br>
+
+<b>AAMIR</b>
+
+</footer>
+
+</div>
+
+<script>
+
+function love(){
+document.getElementById("msg").innerHTML=
+"I Love You Sanjana ❤️ Forever & Always";
+}
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=(3+Math.random()*4)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),7000);
+},300);
+
+</script>
+
+</body>
+</html>
